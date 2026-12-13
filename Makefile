@@ -38,7 +38,7 @@ check: site
 	$(BOOKKIT) bounce zh/history/02-theory.html --base $(BASE)
 	node tools/lastline.ts
 	python3 tools/check_text.py _site
-	python3 tools/check_en.py
+	cd $(SNAPSHOT) && python3 tools/check_en.py && python3 tools/check_numbers.py
 
 deploy: check
 	rsync -az --delete _site/ $(HOST):$(DEST)
