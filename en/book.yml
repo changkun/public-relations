@@ -29,3 +29,4 @@ parts:
       - norms/09-contested.md
 back:
   - epilogue.md
+  - glossary.md
