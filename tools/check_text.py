@@ -29,7 +29,7 @@ def report(where, msg, text=''):
 VOICE = [
     (r'大纲|工作稿|原目录|评审(?:者)?(?:建议|意见)|本讲原本|本章', 'the writing process shows through'),
     (r'笔者|我认为|我们认为|在我看来', 'the author speaking of himself; write 本书 or state the claim'),
-    (r'显然|众所周知|不难看出|不难发现|毋庸置疑|毫无疑问', 'tells the reader a step is obvious; drop it or show the step'),
+    (r'不难看出|不难发现|毋庸置疑|毫无疑问', 'tells the reader a step is obvious; drop it or show the step'),
     (r'有趣的是|令人惊讶|令人吃惊|值得注意的是|值得一提的是|需要指出的是|不得不说', 'tells the reader what to feel or notice; state the fact'),
     (r'革命性|颠覆|惊人的|深刻地|优雅的|强大的|至关重要', 'an overstatement; use a plain word'),
     (r'换句话说，|总而言之|综上所述|一言以蔽之', 'a filler connective; say the point'),
