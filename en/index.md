@@ -13,7 +13,7 @@ status: done
 
 This book introduces public relations as a discipline in nine lectures: its history, theory, measurement, practice, ethics and current disputes. It is written for readers who teach themselves, and its aim is understanding the discipline, not a professional qualification.
 
-The first two lectures cover where the field came from and its foundational theories; the middle five cover measurement, practice, message design, channels and crisis communication; the last two cover ethics and law, and several contemporary practices on which there is no consensus. From the second lecture on, every lecture uses the same fictional organization as its example: a battery maker that wants to build a new plant outside a small town. The [@sec-preface] explains how to read the book.
+The book has three parts. [@sec-part-history] covers where the field came from and its foundational theories; [@sec-part-practice] covers research and practice, from measuring effects to crisis communication; [@sec-part-norms] covers ethics and law, and several contemporary practices on which there is no consensus. From the second lecture on, every lecture uses the same fictional organization as its example: a battery maker that wants to build a new plant outside a small town. A closing epilogue follows that case back through the nine lectures and lists the questions still open. The [@sec-preface] explains how to read the book.
 
 </div>
 </div>
