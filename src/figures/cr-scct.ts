@@ -52,7 +52,7 @@ const labels = {
     denyWhat: "Deny that the crisis exists, or deny responsibility",
     denyWhen: "For rumors and other cases with no responsibility",
     diminishName: "Diminish",
-    diminishWhat: "Show that the organization's responsibility is limited",
+    diminishWhat: "Show that the organization’s responsibility is limited",
     diminishWhen: "or that the harm is less serious than it looks",
     rebuildName: "Rebuild",
     rebuildWhat: "Compensate those affected",

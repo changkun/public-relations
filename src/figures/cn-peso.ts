@@ -42,13 +42,13 @@ const labels = {
     paidCredibility: "Credibility: low",
     ownedName: "Owned media",
     ownedExamples: "Website, blog, newsletter",
-    ownedCredibility: "Credibility: the speaker's reputation",
+    ownedCredibility: "Credibility: the speaker’s reputation",
     earnedControl: "Low",
     sharedControl: "Medium",
     paidControl: "High",
     ownedControl: "High",
-    axis: "The organization's control",
-    describe: "Four kinds of channel ordered by the organization's control, from low to high: earned media (credibility from third-party judgment), shared media (from peers), paid media (low credibility) and owned media (from the speaker's reputation). The more control, the less third-party endorsement.",
+    axis: "The organization’s control",
+    describe: "Four kinds of channel ordered by the organization’s control, from low to high: earned media (credibility from third-party judgment), shared media (from peers), paid media (low credibility) and owned media (from the speaker’s reputation). The more control, the less third-party endorsement.",
   },
 };
 
