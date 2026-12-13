@@ -1,0 +1,56 @@
+/* What this book adds to the engine's stylesheet. */
+
+/* The landing page: room between the cover block and the text that follows it. */
+.cover-top { margin-bottom: 1.6em; }
+
+/* The engine marks an aside (深入一步) as skippable with an English word after its
+   label; on Chinese pages the word is Chinese. */
+:lang(zh) .callout-aside .callout-label::after { content: " · 可跳过"; }
+:lang(en) .callout-aside .callout-label::after { content: " · optional"; }
+
+/* The English subtitle is longer than the engine's column of 22 characters and still
+   fits across the cover, so it stays on one line. */
+:lang(en) .bc-sub { max-width: none; }
+
+/* Lines of text. No heading, contents entry, caption or paragraph ends in a line of one
+   character (tools/lastline.ts measures it): running text avoids a short last line, and
+   short texts that wrap (headings, entries of a contents list, captions, labels) are set
+   in lines of about equal length. */
+body { text-wrap: pretty; }
+h1, h2, h3, h4, h5, caption, th, summary, .book-subtitle,
+.nav-title, .nav-part-link, .toc a, .book-toc a > span, .bt-part h3, .xref-title, .path-who,
+.callout-title, .fig-hint { text-wrap: balance; }
+
+figcaption { text-wrap: pretty; }
+/* Set by the build (src/hooks.ts, lines): a block's last characters, and a short table
+   cell, which stays on one line also where a trace table's columns may wrap. */
+.nb, .cell-short { white-space: nowrap !important; }
+
+/* A phrase of a Chinese title (src/hooks.ts, lines): it goes to the next line whole,
+   and breaks inside only when it is longer than the line. */
+.ph { display: inline-block; max-width: 100%; }
+
+/* A source page's title is a file's path: on a phone it is set smaller, so it breaks at
+   a slash and not inside the file's name. */
+@media (max-width: 440px) {
+  .source-title { font-size: 1rem !important; }
+  .source-title code { overflow-wrap: break-word; }
+}
+
+/* A part page's chapter list: a title that wraps continues under its first line, beside
+   the number, as the chapter's summary below it does. */
+.part-chapters a { display: flex; }
+.part-ch-num { flex: none; width: 1.75em; min-width: 0; }
+.part-ch-title { text-wrap: balance; }
+.part-chapters p { margin-top: 5px !important; }
+
+/* The contents of the landing page: the columns stand further apart than the lines of
+   one entry, and an entry that wraps keeps its lines closer together than two entries. */
+.book-toc { column-gap: 44px; line-height: 1.28; }
+.bt-part { margin-bottom: 20px; }
+.bt-part h3 { margin-bottom: 6px; }
+.bt-part li a { padding: 3.5px 0; gap: 9px; }
+
+/* A table of terms, dates or functions: the first column, which names the row, keeps
+   its words on one line where it can and the other columns take the rest. */
+.table-wrap td:first-child { min-width: 5.5em; }
