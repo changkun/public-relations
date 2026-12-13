@@ -13,7 +13,6 @@ import { measure, nb, wrap } from "./lib/cards.ts";
 
 const labels = {
   zh: {
-    subtitle: "第一讲的事件，按年份排列",
     agentry: "新闻代理人造势",
     lee: `${nb("Ivy Lee")}《原则宣言》`,
     creel: "公共信息委员会",
@@ -27,10 +26,9 @@ const labels = {
     since: "{y} 年起",
     year: "{y} 年",
     span: "{a} 至 {b} 年",
-    describe: "第一讲的事件排在 1880 年至 2020 年的时间轴上：1900 年以前的新闻代理人造势，1906 年 Ivy Lee 的《原则宣言》，1917 至 1919 年的公共信息委员会，1923 至 1928 年 Bernays 的两部著作，1927 年 Arthur Page 进入管理层，1947 年美国公共关系协会成立，1980 至 1989 年公关进入中国大陆，1984 年 Grunig 与 Hunt 的教材，2000 年起社交媒体普及。",
+    describe: "学科史的九个事件排在 1880 年至 2020 年的时间轴上：1900 年以前的新闻代理人造势，1906 年 Ivy Lee 的《原则宣言》，1917 至 1919 年的公共信息委员会，1923 至 1928 年 Bernays 的两部著作，1927 年 Arthur Page 进入管理层，1947 年美国公共关系协会成立，1980 至 1989 年公关进入中国大陆，1984 年 Grunig 与 Hunt 的教材，2000 年起社交媒体普及。",
   },
   en: {
-    subtitle: "The events of Lecture 1, by year",
     agentry: "Press agents' publicity stunts",
     lee: `${nb("Ivy Lee's")} Declaration of Principles`,
     creel: "Committee on Public Information",
@@ -44,7 +42,7 @@ const labels = {
     since: "from {y}",
     year: "{y}",
     span: "{a} to {b}",
-    describe: "The events of Lecture 1 on a time axis from 1880 to 2020: press agents' publicity stunts before 1900, Ivy Lee's Declaration of Principles in 1906, the Committee on Public Information from 1917 to 1919, Bernays's two books from 1923 to 1928, Arthur Page joining management in 1927, the founding of PRSA in 1947, PR entering mainland China from 1980 to 1989, Grunig and Hunt's textbook in 1984, and social media spreading from 2000.",
+    describe: "Nine events in the history of the field on a time axis from 1880 to 2020: press agents' publicity stunts before 1900, Ivy Lee's Declaration of Principles in 1906, the Committee on Public Information from 1917 to 1919, Bernays's two books from 1923 to 1928, Arthur Page joining management in 1927, the founding of PRSA in 1947, PR entering mainland China from 1980 to 1989, Grunig and Hunt's textbook in 1984, and social media spreading from 2000.",
   },
 };
 
@@ -102,9 +100,8 @@ function render(st: State<P>, lang: Lang): string {
   const lw = Math.max(...EVENTS.map((e) => measure(L[e.key], TYPE.label)));
   const ww = Math.max(...EVENTS.map((e) => measure(when(e, L), TYPE.small)));
   const out: string[] = [];
-  const sub = wrap(L.subtitle, W - 2, TYPE.body);
-  sub.forEach((s, k) => out.push(text(1, 12 + 16 * k, s, { "font-size": TYPE.body, class: "fig-t-muted" })));
-  const top = 12 + 16 * (sub.length - 1);
+  // The axis years stand 8px above the axis: the top leaves room for them.
+  const top = -12;
   // Wide: the names in a column on the left, the marks on the axis beside them, each
   // followed by its dates.
   const wxL = Math.ceil(lw) + 18, wxR = W - 1 - Math.ceil(ww) - 12;
