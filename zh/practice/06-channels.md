@@ -111,7 +111,7 @@ PESO 按组织对渠道的控制权给渠道分类。下图把四类渠道按控
 
 有人直接向 AI 助手提问。AI 助手的回答常常附带来源链接，于是出现了一个渠道问题：哪些内容会被 AI 当作来源引用。
 
-Heather Sliwinski 在 2025 年 11 月的一期通讯《Buzzworthy》里讨论了这个问题。她批评“直接面向受众”的主张忽视了人们现在怎样搜索和发现组织，并引用 Muck Rack 的一项研究称，AI 工具引用的链接中超过 89% 来自赢得媒体。她认为，有人向 ChatGPT、Gemini 或 Perplexity 询问某个行业时，AI 引用的是 Business Insider、Forbes、路透社和有信誉的行业刊物上的文章，不会去引用首席执行官的推文。
+Heather Sliwinski 在 2025 年 11 月的一期通讯《Buzzworthy》里讨论了这个问题。她批评“直接面向受众”的主张忽视了人们现在怎样搜索和发现组织，并引用 Muck Rack 的一项研究称，AI 工具引用的链接中有 89% 来自赢得媒体。她认为，有人向 ChatGPT、Gemini 或 Perplexity 询问某个行业时，AI 引用的是 Business Insider、Forbes、路透社和有信誉的行业刊物上的文章，不会去引用首席执行官的推文。
 
 这项研究的数据在 2025 年 7 月收集，Muck Rack 本身出售这类监测工具，它也提醒 AI 系统变化很快。如果这类发现成立，赢得媒体除了影响读者，还影响 AI 助手怎样回答关于组织的问题。第九讲讨论生成式引擎优化（generative engine optimization）时，会比较不同来源的数字，并讨论它们引起的争论。
 
