@@ -82,7 +82,9 @@ for f in files:
                 report(where, f'"{m.group(0)}": {msg}', text)
         for pat, want in TERMS:
             m = re.search(pat, text)
-            if m:
+            # A line that uses the fixed term may name the other word while explaining it
+            # (伪草根运动 takes its English name from a brand of 人造草皮).
+            if m and want.split('（')[0] not in text:
                 report(where, f'"{m.group(0)}": write {want}', text)
 
 for p in sorted(glob.glob(os.path.join(site, '**/*.html'), recursive=True)):
