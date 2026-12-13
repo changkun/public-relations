@@ -56,5 +56,8 @@ figcaption { text-wrap: pretty; }
 .table-wrap td:first-child { min-width: 5.5em; }
 
 /* A titled reference to a lecture carries the lecture's label (第一讲, Lecture 1), not
-   a bare number: its box takes the label's width instead of the engine's 1.5em. */
+   a bare number: its box takes the label's width instead of the engine's 1.5em. The
+   preface's list continues each reference with a description, so the reference stays
+   in the line instead of being the engine's row of its own. */
+.xref-titled { display: inline; padding: 0; }
 .xref-titled .xref-num { width: auto; white-space: nowrap; }
