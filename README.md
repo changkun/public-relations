@@ -9,7 +9,7 @@ Published at https://changkun.de/public-relations/, in Chinese (the original) an
 
 ## Structure
 
-A preface, nine lectures in three parts, and an epilogue. Each part opens with a page on what its lectures cover and how they connect; the epilogue follows the running case back through the nine lectures and closes with open questions.
+A preface, nine lectures in three parts, an epilogue and a glossary. Each part opens with a page on what its lectures cover and how they connect; the epilogue follows the running case back through the nine lectures and closes with open questions.
 
 | Part | Lectures |
 |---|---|
