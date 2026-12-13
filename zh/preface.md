@@ -41,7 +41,7 @@ status: done
 
 按顺序读最省力。[@sec-theory]是全书的地基，后面几乎每一讲都要回到它：[@sec-measurement]测量组织和公众的关系，[@sec-messages]讨论同一件事的不同说法，[@sec-channels]给公众分组、寻找人群里的意见领袖，用的都是[@sec-theory]的理论。[@sec-channels]还用到[@sec-measurement]的测量层级和[@sec-messages]的说服原则。[@sec-contested]用到前八讲的内容，最好放在最后读。
 
-时间不多的读者，可以先读[@sec-theory]，再按需要挑读。[@sec-history]、[@sec-crisis]和[@sec-ethics]最少依赖前面的内容，可以单独读。[@sec-measurement]和[@sec-practice]读过[@sec-theory]就可以读。[@sec-messages]、[@sec-channels]和[@sec-contested]要用到前面好几讲的概念，跳着读会吃力一些。各讲用到前面讲过的概念时，都会写明出自哪一讲，需要时可以回去查。
+时间不多的读者，可以先读[@sec-theory]，再按需要挑读。[@sec-history]、[@sec-crisis]和[@sec-ethics]最少依赖前面的内容，可以单独读。[@sec-measurement]和[@sec-practice]读过[@sec-theory]就可以读。[@sec-messages]、[@sec-channels]和[@sec-contested]要用到前面好几讲的概念，跳着读会吃力一些。各讲用到前面讲过的概念时，都会写明出自哪一讲，需要时可以回去查。书末的术语表按汉语拼音列出各讲讲解过的概念，每条附一句释义和出处。
 
 每讲都有一节讨论这一讲的内容受到的质疑或尚未解决的问题，把各方的说法和依据并排列出。每讲末尾有三样东西。“读物”列出几本书，每本附一句说明，说它适合用来读什么。“练习”只有一项，后面附一两句做法上的提示。“参考文献”列出这一讲用到的论文和资料，多数附有原文的链接。
 
