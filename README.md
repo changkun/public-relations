@@ -1,12 +1,11 @@
 # 公共关系九讲
 
 Nine lectures on public relations as a discipline: its history, theory, measurement,
-practice, ethics and law, and the practices still in dispute. The book is written in
-Chinese for readers who teach themselves; from the second lecture on, every lecture applies
-its tools to one fictional company, a battery maker that wants to build a plant outside a
-small town.
+practice, ethics and law, and the practices still in dispute. The book is written for
+readers who teach themselves; from the second lecture on, every lecture applies its tools to
+one fictional company, a battery maker that wants to build a plant outside a small town.
 
-Published at https://changkun.de/public-relations/.
+Published at https://changkun.de/public-relations/, in Chinese (the original) and in English.
 
 ## Structure
 
@@ -36,14 +35,17 @@ caches works: `~/Library/Caches/ms-playwright/chromium_headless_shell-*/...`).
 
 ## Layout
 
-- `zh/`: the Chinese edition: one Markdown file per lecture, ordered by `zh/book.yml`. Each
-  lecture cites its sources in the text and lists them at its end.
+- `zh/`: the Chinese edition, the original: one Markdown file per lecture, ordered by
+  `zh/book.yml`. Each lecture cites its sources in the text and lists them at its end.
+- `en/`: the English edition, translated from `zh/`: the same pages at the same paths.
 - `src/figures/`: the diagrams, one TypeScript module each, rendered to SVG at build time.
 - `src/cover.ts`, `src/styles/`, `src/hooks.ts`: the cover art, the styles this book adds,
   and the points where the build calls into the book.
 - `book.config.ts`: what the book tells the engine.
-- `tools/`: `check_text.py` (wording and leftovers the build does not catch), `count.py`
-  (length per lecture), `lastline.ts` (no wrapped block ends in a line of one character).
+- `tools/`: `check_text.py` (wording and leftovers the build does not catch), `check_en.py`
+  (an English page against its Chinese original: no Chinese left, the same headings,
+  figures, links, tables and lists), `count.py` (length per lecture), `lastline.ts` (no
+  wrapped block ends in a line of one character).
 
 ## License
 
