@@ -81,3 +81,21 @@ figcaption { text-wrap: pretty; }
    the Chinese edition (a sample statement, a press release) stands upright, set off by
    its indent and colour alone. */
 html[lang="zh"] .article blockquote { font-style: normal; }
+
+/* The glossary on a phone: four columns (three in English) leave the definition a
+   narrow strip and push the lecture out of view, so each entry stacks instead. The
+   term and its English name share the first line, the definition follows, and the
+   lecture closes the entry in the small type of a note. */
+@media (max-width: 600px) {
+  .article:has(#sec-glossary) .table-wrap { overflow: visible; }
+  .article:has(#sec-glossary) table,
+  .article:has(#sec-glossary) tbody { display: block; width: 100%; }
+  .article:has(#sec-glossary) thead { display: none; }
+  .article:has(#sec-glossary) tr { display: block; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+  .article:has(#sec-glossary) td { display: block; padding: 0; border: 0; }
+  .article:has(#sec-glossary) td:first-child { display: inline; font-weight: 600; }
+  html[lang="zh"] .article:has(#sec-glossary) td:nth-child(2) { display: inline; margin-left: .6em; color: var(--ink-3); }
+  html[lang="zh"] .article:has(#sec-glossary) td:nth-child(3),
+  html[lang="en"] .article:has(#sec-glossary) td:nth-child(2) { margin-top: 3px; }
+  .article:has(#sec-glossary) td:last-child { margin-top: 3px; font-size: .86em; color: var(--ink-3); }
+}
