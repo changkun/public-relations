@@ -1,4 +1,4 @@
-# 公共关系九讲
+# Nine Lectures on Public Relations
 
 Nine lectures on public relations as a discipline: its history, theory, measurement,
 practice, ethics and law, and the practices still in dispute. The book is written for
