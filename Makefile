@@ -34,10 +34,11 @@ site: snapshot
 
 check: site
 	$(BOOKKIT) shots --all
-	$(BOOKKIT) sweep zh/index.html zh/history/02-theory.html --base $(BASE)
+	$(BOOKKIT) sweep zh/index.html zh/history/02-theory.html en/index.html en/history/02-theory.html --base $(BASE)
 	$(BOOKKIT) bounce zh/history/02-theory.html --base $(BASE)
 	node tools/lastline.ts
 	python3 tools/check_text.py _site
+	python3 tools/check_en.py
 
 deploy: check
 	rsync -az --delete _site/ $(HOST):$(DEST)
