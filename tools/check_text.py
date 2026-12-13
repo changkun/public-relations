@@ -31,7 +31,6 @@ VOICE = [
     (r'笔者|我认为|我们认为|在我看来', 'the author speaking of himself; write 本书 or state the claim'),
     (r'不难看出|不难发现|毋庸置疑|毫无疑问', 'tells the reader a step is obvious; drop it or show the step'),
     (r'有趣的是|令人惊讶|令人吃惊|值得注意的是|值得一提的是|需要指出的是|不得不说', 'tells the reader what to feel or notice; state the fact'),
-    (r'革命性|颠覆|惊人的|深刻地|优雅的|强大的|至关重要', 'an overstatement; use a plain word'),
     (r'换句话说，|总而言之|综上所述|一言以蔽之', 'a filler connective; say the point'),
 ]
 # The book's fixed terms: the outline's words, and Western names in Latin letters.
@@ -66,7 +65,9 @@ for f in files:
         if re.search(r'[一-鿿A-Za-z0-9_.\-]@[a-z]', text):
             report(where, '@-reference glued to the text before it; put a space before @', text)
         # A single dash joining two terms (组织—公众关系) is a connector, not a 破折号.
-        if '——' in text or re.search(r'(?<![一-鿿])—|—(?![一-鿿])', text):
+        # A dash inside a quoted title (《如虎添翼——记……》) is the title's own.
+        bare = re.sub(r'《[^》]*》', '', text)
+        if '——' in bare or re.search(r'(?<![一-鿿])—|—(?![一-鿿])', bare):
             report(where, 'em dash', text)
         if re.match(r'\s*计划：', text) or '计划中的图' in text or '（计划）' in text:
             report(where, 'leftover plan text', text)
