@@ -66,5 +66,5 @@ figcaption { text-wrap: pretty; }
    the header of a phone narrower than 340px at the engine's 15px; a smaller size keeps
    it to two beside the buttons. */
 @media (max-width: 339px) {
-  .topbar-site .brand { font-size: 12.5px; }
+  html[lang="en"] .topbar-site .brand { font-size: 12.5px; }
 }
