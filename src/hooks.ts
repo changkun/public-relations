@@ -149,3 +149,18 @@ export function lines(): Hooks {
     },
   };
 }
+
+// A titled reference to a lecture ([+@sec-history]) prints the chapter's bare number
+// before its title ("1 学科史"). This book names its chapters as lectures, so the number
+// becomes the lecture's label ("第一讲 学科史", "Lecture 1 History of the field"). A
+// titled reference to a section (its href carries a #) keeps its number.
+export function lectureTitles(label: Record<string, (n: string) => string>): Hooks {
+  return {
+    html(html, _p, ed) {
+      const name = label[ed.lang];
+      if (!name) return html;
+      return html.replace(/(<a class="xref xref-titled" href="[^"#]*">)<span class="xref-num">(\d+)<\/span>/g,
+        (_m, open, n) => `${open}<span class="xref-num">${name(n)}</span>`);
+    },
+  };
+}

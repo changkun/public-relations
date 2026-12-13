@@ -4,7 +4,7 @@
 
 import { existsSync } from "node:fs";
 import { defineBook } from "bookkit/config.ts";
-import { footerAuthor, head, lines } from "./src/hooks.ts";
+import { footerAuthor, head, lectureTitles, lines } from "./src/hooks.ts";
 
 // The book is nine lectures. Its chapters are named as lectures: 第三讲 in the Chinese
 // edition, Lecture 3 in the English one, in headings, cross-references, the sidebar and
@@ -51,7 +51,7 @@ export default defineBook({
     org: { name: "Latere AI", url: "https://latere.ai", mark: "src/styles/latere-mark.svg" },
     source: false,
   },
-  hooks: [footerAuthor({ en: "Changkun Ou" }), lines(), head({
+  hooks: [footerAuthor({ en: "Changkun Ou" }), lines(), lectureTitles({ zh: lectureZh, en: (n: string) => `Lecture ${n}` }), head({
     zh: "公共关系这门学科的九讲：历史、理论、测量、实务、伦理与法律，以及尚无共识的当代做法。",
     en: "Nine lectures on public relations: its history, theory, measurement, practice, ethics and law, and the practices still in dispute.",
   })],
