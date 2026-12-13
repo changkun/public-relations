@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "How industry codes and the laws of different places handle truthfulness and disclosure, where several contested practices cross the line, and how far codes reach."
 ---
 # Ethics and law {#sec-ethics}
 

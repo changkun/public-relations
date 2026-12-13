@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "Five research methods and the four levels of effects, why coverage cannot be priced as advertising, and how to design measurement for a piece of work."
 ---
 # Research and measuring effects {#sec-measurement}
 

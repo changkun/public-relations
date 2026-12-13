@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "Channels fall into four kinds by how much control the organization has; afterward a reader can pick the key publics out of “everyone” and assign goals to each kind of channel."
 ---
 # Channels and distribution {#sec-channels}
 

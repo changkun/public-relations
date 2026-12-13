@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "Using rhetoric, persuasion research and positioning to decide what to say and how to say it, then writing it up as one page and in several formats."
 ---
 # Narrative and message design {#sec-messages}
 

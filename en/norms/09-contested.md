@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "Compares the claims, grounds and objections of six practices that are spreading, and shows how to judge the conditions under which a new practice holds."
 ---
 # Contemporary practices without consensus {#sec-contested}
 

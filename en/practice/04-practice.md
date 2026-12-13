@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "What each of six functions does, the rules of media relations, and how reporters choose stories; afterward a reader can work out who should learn a piece of news first."
 ---
 # Traditional practice {#sec-practice}
 

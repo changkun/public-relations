@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "How to identify an issue before it becomes a crisis, and how, once a crisis strikes, to choose a response by the responsibility the public attributes to the organization."
 ---
 # Crisis communication and issues management {#sec-crisis}
 

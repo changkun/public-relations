@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "Nine people and events show how modern public relations took shape, along with the objections to this way of telling it, so that readers can see where today’s disputes come from."
 ---
 # History of the field {#sec-history}
 

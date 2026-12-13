@@ -1,5 +1,6 @@
 ---
 status: done
+synopsis: "How publics form around problems, how organizations treat publics, and how messages affect perception: the concepts the later lectures share."
 ---
 # Foundational theories {#sec-theory}
 
