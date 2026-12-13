@@ -76,3 +76,8 @@ figcaption { text-wrap: pretty; }
 .toc-frame a { color: var(--ink); text-decoration: none; }
 .toc-frame a:hover { color: var(--accent-ink); }
 .toc-frame a + a { margin-left: 1.2em; }
+
+/* Chinese has no italic: the browser would slant the characters. A quoted passage in
+   the Chinese edition (a sample statement, a press release) stands upright, set off by
+   its indent and colour alone. */
+html[lang="zh"] .article blockquote { font-style: normal; }
