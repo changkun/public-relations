@@ -8,11 +8,13 @@ front:
 parts:
   - id: history
     title: "历史与理论"
+    intro: history/index.md
     chapters:
       - history/01-history.md
       - history/02-theory.md
   - id: practice
-    title: "测量与实务"
+    title: "研究与实务"
+    intro: practice/index.md
     chapters:
       - practice/03-measurement.md
       - practice/04-practice.md
@@ -20,7 +22,10 @@ parts:
       - practice/06-channels.md
       - practice/07-crisis.md
   - id: norms
-    title: "伦理与争议"
+    title: "规范与争议"
+    intro: norms/index.md
     chapters:
       - norms/08-ethics.md
       - norms/09-contested.md
+back:
+  - epilogue.md
