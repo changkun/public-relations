@@ -1,0 +1,25 @@
+{
+  "name": "public-relations",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nine lectures on public relations: its history, theory, measurement, practice, ethics, and the practices still in dispute.",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "build": "bookkit build",
+    "dev": "bookkit dev",
+    "test": "node --test 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "bookkit": "file:../bookkit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "playwright-core": "1.63.0",
+    "typescript": "^7.0.2"
+  },
+  "license": "(MIT AND CC-BY-NC-SA-4.0)"
+}
