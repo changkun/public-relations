@@ -75,7 +75,10 @@ figcaption { text-wrap: pretty; }
 .book-toc + .toc-frame { margin-top: 18px !important; }
 .toc-frame a { color: var(--ink); text-decoration: none; }
 .toc-frame a:hover { color: var(--accent-ink); }
-.toc-frame a + a { margin-left: 1.2em; }
+/* One page to a line: "结语　回看与展望" carries a space of its own, so pages set side by
+   side would read as three. */
+.toc-frame a { display: block; width: fit-content; }
+.toc-frame a + a { margin-top: 7px; }
 
 /* Chinese has no italic: the browser would slant the characters. A quoted passage in
    the Chinese edition (a sample statement, a press release) stands upright, set off by
