@@ -164,3 +164,21 @@ export function lectureTitles(label: Record<string, (n: string) => string>): Hoo
     },
   };
 }
+
+// The landing page's table of contents lists the parts and their lectures; the engine
+// leaves out the pages before and after them. The preface stands above the parts and
+// the closing pages below them, each under its own title, so the contents show where
+// the book begins and where it ends.
+export function frameInContents(): Hooks {
+  return {
+    html(html, page, ed) {
+      if (page.kind !== "index") return html;
+      const row = (pages: typeof ed.book.front) => pages.length
+        ? `<p class="toc-frame">${pages.map((p) => `<a href="@@ROOT@@${p.href}">${ed.titles.get(p.href) ?? ""}</a>`).join("")}</p>`
+        : "";
+      const before = row(ed.book.front.filter((p) => p.kind !== "index"));
+      const after = row(ed.book.back);
+      return html.replace(/(<nav class="book-toc"[\s\S]*?<\/nav>)/, `${before}$1${after}`);
+    },
+  };
+}
