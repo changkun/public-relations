@@ -68,3 +68,11 @@ figcaption { text-wrap: pretty; }
 @media (max-width: 339px) {
   html[lang="en"] .topbar-site .brand { font-size: 12.5px; }
 }
+
+/* The preface above the parts in the landing page's contents, and the closing pages
+   below them, set like a part's heading. */
+.toc-frame { margin: 0 0 14px !important; font: 600 14px/1.3 var(--font-ui); }
+.book-toc + .toc-frame { margin-top: 18px !important; }
+.toc-frame a { color: var(--ink); text-decoration: none; }
+.toc-frame a:hover { color: var(--accent-ink); }
+.toc-frame a + a { margin-left: 1.2em; }
