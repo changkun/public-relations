@@ -54,3 +54,7 @@ figcaption { text-wrap: pretty; }
 /* A table of terms, dates or functions: the first column, which names the row, keeps
    its words on one line where it can and the other columns take the rest. */
 .table-wrap td:first-child { min-width: 5.5em; }
+
+/* A titled reference to a lecture carries the lecture's label (第一讲, Lecture 1), not
+   a bare number: its box takes the label's width instead of the engine's 1.5em. */
+.xref-titled .xref-num { width: auto; white-space: nowrap; }
