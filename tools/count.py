@@ -5,7 +5,7 @@
 
 The measure is the number of CJK ideographs in everything below the front matter: prose,
 tables, boxes, figure captions, comments in code. Punctuation, Latin text, digits and math
-are not counted. This is the number the length guidance of CONVENTIONS.md refers to.
+are not counted. The count helps keep the lectures in proportion.
 """
 import glob, re, sys
 
@@ -31,7 +31,7 @@ def sections(text):
 
 files = sys.argv[1:]
 if not files:
-    for f in ['zh/preface.md'] + sorted(glob.glob('zh/*/[0-9][0-9]-*.md')):
+    for f in ['zh/preface.md'] + sorted(glob.glob('zh/*/index.md')) + sorted(glob.glob('zh/*/[0-9][0-9]-*.md')) + ['zh/epilogue.md']:
         status = re.search(r'^status:\s*(\w+)', open(f, encoding='utf8').read(), re.M)
         print(f'{len(HAN.findall(body(f))):7d}  {status.group(1) if status else "":8s} {f}')
     sys.exit(0)

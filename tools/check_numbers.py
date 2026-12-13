@@ -55,7 +55,7 @@ def numbers(s):
 
 
 bad = 0
-pages = sys.argv[1:] or sorted(glob.glob("en/*/*.md"))
+pages = sys.argv[1:] or sorted(p for p in glob.glob("en/**/*.md", recursive=True) if not p.endswith("en/index.md"))
 for en in pages:
     zh = "zh/" + en[3:]
     z, e = text(zh), text(en)
