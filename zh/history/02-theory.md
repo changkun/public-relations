@@ -29,6 +29,8 @@ James Grunig 从二十世纪六十年代起把这个想法发展成可以测量�
 
 利益相关者和公众容易混用，其实方向相反。利益相关者是从组织一侧划出来的：组织的决定会波及谁。公众是从问题一侧自己形成的：谁觉得这件事和自己有关，并开始行动。Grunig 的说法是，利益相关者一旦意识到问题并行动起来，就成了公众。实务上的顺序因此是先列出利益相关者，再观察其中哪些正在变成公众。
 
+组织为什么要顾及利益相关者，有两种不同的回答。Thomas Donaldson 和 Lee Preston 在 1995 年把利益相关者理论分成三个层面：描述性的，说明企业实际上怎样对待各方；工具性的，说明照顾各方是否有助于盈利等目标；规范性的，主张各方的利益本身就值得尊重，不论是否有利可图。他们认为规范性的一面是这个理论的核心。对公关来说，这个区分决定了一项承诺能维持多久。如果砚溪公开水质数据只是因为这有助于通过审批，审批通过后这件事就失去了理由；如果它承认住户有权知道自己喝的是什么水，数据就会一直公开。
+
 利益相关者往往有几十类，不可能同等对待。Ronald Mitchell、Bradley Agle 和 Donna Wood 在 1997 年提出显著性模型（stakeholder salience model），用三个属性判断管理者应当把注意力优先给谁：
 
 - 权力：能否把自己的意志加给组织，比如审批、起诉、撤资、组织抵制。
@@ -51,6 +53,14 @@ James Grunig 从二十世纪六十年代起把这个想法发展成可以测量�
 
 这张表最重要的用法不是排序本身，而是看属性怎样变化。依赖型利益相关者之所以叫这个名字，是因为他们要借别人的权力才能实现诉求。住户一旦请环保组织代为提起诉讼，或者那位短视频创作者拍了一条取水口的视频，住户就同时有了权力、合法性和紧迫性，变成确定型。Mitchell 等人在论文中强调，显著性是动态的，管理者要盯住的是那些可能获得第二个、第三个属性的群体。
 
+## 系统论：公关在组织的边界上
+
+公关学者常用系统论说明公关在组织里的位置。系统论把组织看成一个系统：它从环境中取得资源，向环境输出产品和服务，同时受环境变化的影响。封闭系统不理会环境，开放系统根据环境的反馈调整自己。Cutlip、Center 和 Broom 的教材用这个框架解释公关的任务：组织要生存，就要在环境变化时调整自己，或者设法改变环境，公关负责其中与公众有关的那一部分。
+
+按这个看法，公关人员站在组织的边界上，管理学称这类岗位为跨边界角色（boundary spanner）。他们做两件方向相反的事：把外部的信息带进组织，比如监测舆论、提醒管理层哪些议题正在形成；把组织的决定和理由带出去。前一件事常被忽略。砚溪的传播团队如果只负责发稿，就只在做后一件；如果它每周向管理层报告业主群里在讨论什么、住户最担心哪几个问题，它才在做前一件。
+
+下一节的四种模式也可以用这个框架理解：单向模式接近封闭系统，只向外输出；双向模式接近开放系统，从环境中取得反馈。两种双向模式的区别在于反馈用来做什么，是调整说法，还是调整组织本身。
+
 ## 四种模式：组织怎样对待公众
 
 James Grunig 和 Todd Hunt 在 1984 年的教科书《Managing Public Relations》中，把公关实务归纳为四种模式。它们大致对应第一讲中的几个历史阶段，也可以当作组织对待公众的四种态度。用砚溪举例：
@@ -69,6 +79,8 @@ James Grunig 和 Todd Hunt 在 1984 年的教科书《Managing Public Relations�
 前两种模式是单向传播，后两种是双向传播。区分第三、第四种的不是有没有做调研，而是谁可能改变：非对称模式只要求公众改变，对称模式要求组织也准备改变。Grunig 认为对称模式既更合乎伦理，也更有效，后面的卓越研究就是为了检验这一点。
 
 批评者指出，现实中的组织很少只为公众的利益行事。Grunig 和同事后来修正了说法，把对称与非对称看成一条连续的线：一端是组织只设法说服公众，另一端是组织完全让步，中间是双方都能接受的区域。这一修正通常称为混合动机模式（mixed-motive model）。它承认组织有自己的利益，只要求沟通的结果落在双方都能接受的范围之内。
+
+另一种修正来自权变理论（contingency theory）。Amanda Cancel、Glen Cameron、Lynne Sallot 和 Michel Mitrook 在 1997 年发表的论文，标题就是它的主张：《It Depends》。他们认为，组织对公众的立场落在一条连续的线上，一端是纯粹的倡导（advocacy），即只为组织的立场争取支持，另一端是完全的顺应（accommodation），即接受公众的要求。组织在线上的位置随情况变化：同一家公司，对一个诉求可能寸步不让，对另一个诉求可能全盘接受。论文列出了 87 个影响立场的因素，包括组织的规模和文化、管理层的态度、公众的力量、威胁的大小和法律约束。权变理论不把对称当作唯一的好做法，它要求公关人员判断此时此地哪一种立场最合适。
 
 ## 卓越理论：什么样的公关对组织有效
 
@@ -177,4 +189,6 @@ Edward Herman 和 Noam Chomsky 在 1988 年的《制造共识》中提出宣传�
 - Entman, R. M. (1993). [Framing: Toward clarification of a fractured paradigm](https://doi.org/10.1111/j.1460-2466.1993.tb01304.x). Journal of Communication, 43(4), 51–58.
 - Ledingham, J. A., & Bruning, S. D. (1998). [Relationship management in public relations](https://doi.org/10.1016/S0363-8111(98)80020-9). Public Relations Review, 24(1), 55–65.
 - Roper, J. (2005). [Symmetrical communication: Excellent public relations or a strategy for hegemony?](https://doi.org/10.1207/s1532754xjprr1701_6) Journal of Public Relations Research, 17(1), 69–86.
+- Donaldson, T., & Preston, L. E. (1995). [The stakeholder theory of the corporation: Concepts, evidence, and implications](https://doi.org/10.5465/amr.1995.9503271992). Academy of Management Review, 20(1), 65–91.
+- Cancel, A. E., Cameron, G. T., Sallot, L. M., & Mitrook, M. A. (1997). [It depends: A contingency theory of accommodation in public relations](https://doi.org/10.1207/s1532754xjprr0901_02). Journal of Public Relations Research, 9(1), 31–63.
 - Grunig, J. E. (Ed.). (1992). Excellence in Public Relations and Communication Management. Lawrence Erlbaum.
