@@ -44,17 +44,16 @@ def check(en):
     zh = "zh/" + en[len("en/"):]
     b, t, h, f, c, l, r, i = shape(en)
     _, t0, h0, f0, c0, l0, r0, i0 = shape(zh)
-    in_fig = False
+    fence = False
     for n, line in enumerate(b.split("\n"), 1):
+        # Inside a figure block only the caption is text; the fences and the other
+        # lines name the module and the label.
         if line.startswith("```"):
-            in_fig = not in_fig
-            if not in_fig:
-                continue
-        text = re.sub(r"\]\([^)]*\)", "]", line)
-        if line.startswith("//| fig-cap:"):
-            in_fig = False
-        elif in_fig:
+            fence = not fence
             continue
+        if fence and not line.startswith("//| fig-cap:"):
+            continue
+        text = re.sub(r"\]\([^)]*\)", "]", line)
         m = HAN.search(text)
         if m:
             report(f"{en}:{n}", f"Chinese left: «{text.strip()[:60]}»")
