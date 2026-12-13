@@ -1,0 +1,26 @@
+# The English edition: the same pages at the same paths as the Chinese original.
+title: Nine Lectures on Public Relations
+author: Changkun Ou
+url: https://changkun.de/public-relations/en/
+front:
+  - index.md
+  - preface.md
+parts:
+  - id: history
+    title: "History and theory"
+    chapters:
+      - history/01-history.md
+      - history/02-theory.md
+  - id: practice
+    title: "Measurement and practice"
+    chapters:
+      - practice/03-measurement.md
+      - practice/04-practice.md
+      - practice/05-messages.md
+      - practice/06-channels.md
+      - practice/07-crisis.md
+  - id: norms
+    title: "Ethics and disputes"
+    chapters:
+      - norms/08-ethics.md
+      - norms/09-contested.md

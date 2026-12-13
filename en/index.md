@@ -1,0 +1,23 @@
+---
+status: done
+---
+
+<div class="cover-top">
+<div class="book-cover bc-light" role="img" aria-label="Cover of Nine Lectures on Public Relations by Changkun Ou. In the lower left corner of a light page stands an ochre square; thin lines leave it, cross an upright dashed line and fan out to five clusters of dots, each with one larger dot; two dashed ochre lines go around the upright line and reach two of the clusters directly.">
+<img src="@@ROOT@@assets/cover-art.svg" alt="" width="400" height="600">
+<div class="bc-text" aria-hidden="true"><span class="bc-author">Changkun Ou</span><span class="bc-title">Nine Lectures on Public Relations</span></div>
+</div>
+<div class="cover-text">
+
+# Nine Lectures on Public Relations {#sec-home}
+
+This book introduces public relations as a discipline in nine lectures: its history, theory, measurement, practice, ethics and current disputes. It is written for readers who teach themselves, and its aim is understanding the discipline, not a professional qualification.
+
+The first two lectures cover where the field came from and its foundational theories; the middle five cover measurement, practice, message design, channels and crisis communication; the last two cover ethics and law, and several contemporary practices on which there is no consensus. From the second lecture on, every lecture uses the same fictional organization as its example: a battery maker that wants to build a new plant outside a small town. The [@sec-preface] explains how to read the book.
+
+</div>
+</div>
+
+## Contents {#contents .unnumbered}
+
+<!--CONTENTS-->
