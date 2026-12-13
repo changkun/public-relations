@@ -9,13 +9,13 @@ Published at https://changkun.de/public-relations/, in Chinese (the original) an
 
 ## Structure
 
-A preface and nine lectures in three parts.
+A preface, nine lectures in three parts, and an epilogue. Each part opens with a page on what its lectures cover and how they connect; the epilogue follows the running case back through the nine lectures and closes with open questions.
 
 | Part | Lectures |
 |---|---|
 | History and theory | 1 History of the field, 2 Theories |
-| Measurement and practice | 3 Research and measurement, 4 Practice, 5 Messages, 6 Channels, 7 Crises and issues |
-| Ethics and disputes | 8 Ethics and law, 9 Practices without consensus |
+| Research and practice | 3 Research and measurement, 4 Practice, 5 Messages, 6 Channels, 7 Crises and issues |
+| Norms and disputes | 8 Ethics and law, 9 Practices without consensus |
 
 ## Working on the book
 
