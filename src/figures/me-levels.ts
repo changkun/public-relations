@@ -1,5 +1,5 @@
 // The four levels at which the effects of public relations are measured, from what was
-// sent out to what it did for the organization: outputs, out-takes, outcomes, impact.
+// sent out to what it did for the organization and the people around it: outputs, out-takes, outcomes, impact.
 // Each box gives the level's name, its English term and the question it answers; arrows
 // lead from one level to the next. On a phone the levels stand in a column, the arrows
 // pointing down.
@@ -21,8 +21,8 @@ const labels = {
     outcomesQuestion: "态度和行为的变化",
     impactName: "影响",
     impactTerm: "impact",
-    impactQuestion: "对组织目标的贡献",
-    describe: "公关效果分四层测量：产出（发布了什么，被谁报道）、接收效果（公众注意并理解了什么）、结果（态度和行为的变化）、影响（对组织目标的贡献），一层通向下一层。",
+    impactQuestion: "给组织、利益相关者和社会带来了什么",
+    describe: "公关效果分四层测量：产出（发布了什么，被谁报道）、接收效果（公众注意并理解了什么）、结果（态度和行为的变化）、影响（给组织、利益相关者和社会带来了什么），一层通向下一层。",
   },
   // The English name is the term itself, so the line that gives the term is empty.
   en: {
@@ -37,8 +37,8 @@ const labels = {
     outcomesQuestion: "Changes in attitudes and behavior",
     impactName: "Impact",
     impactTerm: "",
-    impactQuestion: "Contribution to the organization’s goals",
-    describe: "The effects of public relations are measured at four levels, each leading to the next: outputs (what was released, and who covered it), out-takes (what publics noticed and understood), outcomes (changes in attitudes and behavior), and impact (contribution to the organization’s goals).",
+    impactQuestion: "What it brought for the organization, stakeholders and society",
+    describe: "The effects of public relations are measured at four levels, each leading to the next: outputs (what was released, and who covered it), out-takes (what publics noticed and understood), outcomes (changes in attitudes and behavior), and impact (what it brought for the organization, stakeholders and society).",
   },
 };
 
