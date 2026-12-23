@@ -168,7 +168,7 @@ Chip Heath 和 Dan Heath 兄弟在 2007 年出版的《Made to Stick》讨论另
 
 本讲介绍的方法都可以用来帮助公众理解，也都可以用来绕过公众的判断。这个争论和修辞学一样古老。Plato 批评修辞术操纵人心；Aristotle 把它看作一种可以系统研究、可以建立在知识之上的技艺。
 
-今天的争论大致有三种立场。一种立场认为，信息设计是中性的技术，问题只在于内容是否真实、目的是否正当。另一种立场认为，Cialdini 所说的捷径和精细加工可能性模型中的边缘线索，作用恰恰在于让人少想；专门针对它们设计信息，即使每一条都是真的，也在削弱公众的判断。Kinder 和 Herzog 曾担心，框架会变成纯粹的操纵。Druckman 关于来源可信度的实验、Chong 与 Druckman 关于框架竞争的实验，说明框架的力量有边界，但没有回答边界之内的使用是否正当。第三种立场来自第二讲介绍的对称模式：判断的标准是组织是否准备因为公众的意见而改变，技巧本身是次要的。
+今天的争论大致有三种立场。一种立场认为，信息设计是中性的技术，问题只在于内容是否真实、目的是否正当。另一种立场认为，Cialdini 所说的捷径和精细加工可能性模型中的边缘线索，作用恰恰在于让人少想；专门针对它们设计信息，即使每一条都是真的，也在削弱公众的判断。Kinder 和 Herzog 曾担心，框架有可能变成纯粹的操纵。Druckman 关于来源可信度的实验、Chong 与 Druckman 关于框架竞争的实验，说明框架的力量有边界，但没有回答边界之内的使用是否正当。第三种立场来自第二讲介绍的对称模式：判断的标准是组织是否准备因为公众的意见而改变，技巧本身是次要的。
 
 这些立场各有依据。具体到一份文稿，至少可以检查三件事：它使用的线索是否真实，它省略的事实是否会改变读者的判断，组织是否准备回应读者因此提出的问题。
 
@@ -239,18 +239,23 @@ Chip Heath 和 Dan Heath 兄弟在 2007 年出版的《Made to Stick》讨论另
 - Aristotle. [Rhetoric](http://classics.mit.edu/Aristotle/rhetoric.1.i.html), Book I. Translated by W. Rhys Roberts. The Internet Classics Archive, MIT.
 - Petty, R. E., Cacioppo, J. T., & Goldman, R. (1981). [Personal involvement as a determinant of argument-based persuasion](https://doi.org/10.1037/0022-3514.41.5.847). Journal of Personality and Social Psychology, 41(5), 847–855.
 - Petty, R. E., & Cacioppo, J. T. (1986). [The elaboration likelihood model of persuasion](https://doi.org/10.1016/S0065-2601(08)60214-2). Advances in Experimental Social Psychology, 19, 123–205.
+- Stiff, J. B. (1986). [Cognitive processing of persuasive message cues: A meta-analytic review of the effects of supporting information on attitudes](https://doi.org/10.1080/03637758609376128). Communication Monographs, 53(1), 75–89.
 - Cialdini, R. B. (1984). Influence: How and Why People Agree to Things. William Morrow. New and expanded edition: Influence: The Psychology of Persuasion, Harper Business, 2021.
 - Cialdini, R. B., Vincent, J. E., Lewis, S. K., Catalan, J., Wheeler, D., & Darby, B. L. (1975). [Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique](https://doi.org/10.1037/h0076284). Journal of Personality and Social Psychology, 31(2), 206–215.
 - Freedman, J. L., & Fraser, S. C. (1966). [Compliance without pressure: The foot-in-the-door technique](https://doi.org/10.1037/h0023552). Journal of Personality and Social Psychology, 4(2), 195–202.
 - Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). [A room with a viewpoint: Using social norms to motivate environmental conservation in hotels](https://doi.org/10.1086/586910). Journal of Consumer Research, 35(3), 472–482.
 - Ries, A., & Trout, J. (1972). The Positioning Era Cometh. Advertising Age. [Ries & Ries 网站的重刊（存档）](http://web.archive.org/web/20250806083338/http://www.ries.com/positioning-pioneers/)
 - Ries, A., & Trout, J. (1981). Positioning: The Battle for Your Mind. McGraw-Hill.
+- Fox, S. (1984). The Mirror Makers: A History of American Advertising and Its Creators. William Morrow.
 - Hallahan, K. (1999). [Seven models of framing: Implications for public relations](https://doi.org/10.1207/s1532754xjprr1103_02). Journal of Public Relations Research, 11(3), 205–242.
 - Druckman, J. N. (2001). [On the limits of framing effects: Who can frame?](https://doi.org/10.1111/0022-3816.00100) The Journal of Politics, 63(4), 1041–1066.
 - Chong, D., & Druckman, J. N. (2007). [Framing public opinion in competitive democracies](https://doi.org/10.1017/S0003055407070554). American Political Science Review, 101(4), 637–655.
 - Fisher, W. R. (1984). [Narration as a human communication paradigm: The case of public moral argument](https://doi.org/10.1080/03637758409390180). Communication Monographs, 51(1), 1–22.
+- Rowland, R. C. (1989). [On limiting the narrative paradigm: Three case studies](https://doi.org/10.1080/03637758909390248). Communication Monographs, 56(1), 39–54.
+- Busselle, R., & Bilandzic, H. (2008). [Fictionality and perceived realism in experiencing stories: A model of narrative comprehension and engagement](https://doi.org/10.1111/j.1468-2885.2008.00322.x). Communication Theory, 18(2), 255–280.
 - Heath, C., & Heath, D. (2006). [The curse of knowledge](https://hbr.org/2006/12/the-curse-of-knowledge). Harvard Business Review, December 2006.
 - Heath, C., & Heath, D. (2007). Made to Stick: Why Some Ideas Survive and Others Die. Random House.
 - Google Inc. (2004). [Form S-1 Registration Statement](https://www.sec.gov/Archives/edgar/data/1288776/000119312504073639/ds1.htm), “Letter from the Founders”.
+- Kinder, D. R., & Herzog, D. (1993). [Democratic discussion](https://repository.law.umich.edu/book_chapters/446). In G. E. Marcus & R. L. Hanson (Eds.), Reconsidering the Democratic Public (pp. 347–377). Pennsylvania State University Press.
 - 《中华人民共和国证券法》（2019 年修订），[第七十八条、第八十四条](https://fgk.chinatax.gov.cn/zcfgk/c100009/c5212252/content.html)。
 - 《中华人民共和国反不正当竞争法》（2025 年修订），[第九条](https://www.news.cn/legal/20250627/4b6ec78bc9be4ea9a2968a9d34abd724/c.html)。
