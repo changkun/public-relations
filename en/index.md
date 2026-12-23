@@ -11,9 +11,9 @@ status: done
 
 # Nine Lectures on Public Relations {#sec-home}
 
-This book introduces public relations as a discipline in nine lectures: its history, theory, measurement, practice, ethics and current disputes. It is written for readers who teach themselves, and its aim is understanding the discipline, not a professional qualification.
+Public relations studies how an organization deals with the people it has to do with, such as customers, employees, neighbors, investors and reporters. This book introduces the discipline in nine lectures: its history, theory, measurement, practice, ethics and current disputes. It is written for readers who teach themselves, and its aim is understanding the discipline, not a professional qualification.
 
-The book has three parts. [@sec-part-history] covers where the field came from and its foundational theories; [@sec-part-practice] covers research and practice, from measuring effects to crisis communication; [@sec-part-norms] covers ethics and law, and several contemporary practices on which there is no consensus. From the second lecture on, every lecture uses the same fictional organization as its example: a battery maker that wants to build a new plant outside a small town. A closing epilogue follows that case back through the nine lectures and lists the questions still open. The [@sec-preface] explains how to read the book.
+The book has three parts. [@sec-part-history] covers where the field came from and its basic theories. [@sec-part-practice] covers research and practice, from measuring effects to crisis communication. [@sec-part-norms] covers ethics and law, and several current practices on which there is no agreement yet. From the second lecture on, every lecture uses the same fictional organization as its example: a battery maker that wants to build a new plant outside a small town. A closing epilogue follows that case back through the nine lectures and lists the questions still open. The [@sec-preface] explains how to read the book.
 
 </div>
 </div>

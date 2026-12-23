@@ -1,5 +1,5 @@
-// The events of the first lecture on one time axis, 1880 to 2020: press agents' stunts
-// before 1900, Ivy Lee's Declaration of Principles, the Committee on Public Information,
+// The events of the first lecture on one time axis, 1820 to 2020: press agents' stunts
+// from Barnum's first shows in 1835 to 1900, Ivy Lee's Declaration of Principles, the Committee on Public Information,
 // Bernays's two books, Arthur Page in management, the founding of PRSA, public relations
 // reaching mainland China, Grunig and Hunt's textbook, and social media from 2000 on. A
 // single year is a diamond, a span a bar, and each mark is followed by its dates. On a
@@ -22,11 +22,10 @@ const labels = {
     china: "公关进入中国大陆",
     grunig: "Grunig 与 Hunt 的教材",
     social: "社交媒体普及",
-    before: "{y} 年以前",
     since: "{y} 年起",
     year: "{y} 年",
     span: "{a} 至 {b} 年",
-    describe: "学科史的九个事件排在 1880 年至 2020 年的时间轴上：1900 年以前的新闻代理人造势，1906 年 Ivy Lee 的《原则宣言》，1917 至 1919 年的公共信息委员会，1923 至 1928 年 Bernays 的两部著作，1927 年 Arthur Page 进入管理层，1947 年美国公共关系协会成立，1980 至 1989 年公关进入中国大陆，1984 年 Grunig 与 Hunt 的教材，2000 年起社交媒体普及。",
+    describe: "学科史的九个事件排在 1820 年至 2020 年的时间轴上：1835 年到 1900 年的新闻代理人造势，1906 年 Ivy Lee 的《原则宣言》，1917 至 1919 年的公共信息委员会，1923 至 1928 年 Bernays 的两部著作，1927 年 Arthur Page 进入管理层，1947 年美国公共关系协会成立，1980 至 1989 年公关进入中国大陆，1984 年 Grunig 与 Hunt 的教材，2000 年起社交媒体普及。",
   },
   en: {
     agentry: "Press agents’ publicity stunts",
@@ -38,18 +37,17 @@ const labels = {
     china: "PR enters mainland China",
     grunig: "Grunig and Hunt’s textbook",
     social: "Social media spreads",
-    before: "before {y}",
     since: "from {y}",
     year: "{y}",
     span: "{a} to {b}",
-    describe: "Nine events in the history of the field on a time axis from 1880 to 2020: press agents’ publicity stunts before 1900, Ivy Lee’s Declaration of Principles in 1906, the Committee on Public Information from 1917 to 1919, Bernays’s two books from 1923 to 1928, Arthur Page joining management in 1927, the founding of PRSA in 1947, PR entering mainland China from 1980 to 1989, Grunig and Hunt’s textbook in 1984, and social media spreading from 2000.",
+    describe: "Nine events in the history of the field on a time axis from 1820 to 2020: press agents’ publicity stunts from 1835 to 1900, Ivy Lee’s Declaration of Principles in 1906, the Committee on Public Information from 1917 to 1919, Bernays’s two books from 1923 to 1928, Arthur Page joining management in 1927, the founding of PRSA in 1947, PR entering mainland China from 1980 to 1989, Grunig and Hunt’s textbook in 1984, and social media spreading from 2000.",
   },
 };
 
 type P = Record<string, never>;
 interface Ev { key: keyof typeof labels.zh; start: number; end: number }
 const EVENTS: Ev[] = [
-  { key: "agentry", start: 1880, end: 1900 },
+  { key: "agentry", start: 1835, end: 1900 },
   { key: "lee", start: 1906, end: 1906 },
   { key: "creel", start: 1917, end: 1919 },
   { key: "bernays", start: 1923, end: 1928 },
@@ -59,11 +57,10 @@ const EVENTS: Ev[] = [
   { key: "grunig", start: 1984, end: 1984 },
   { key: "social", start: 2000, end: 2020 },
 ];
-const LO = 1880, HI = 2020;
-const TICKS = Array.from({ length: 8 }, (_, i) => LO + 20 * i);
+const LO = 1820, HI = 2020;
+const TICKS = Array.from({ length: 11 }, (_, i) => LO + 20 * i);
 
 function when(e: Ev, L: Record<string, string>): string {
-  if (e.key === "agentry") return tpl(L.before, { y: e.end });
   if (e.key === "social") return tpl(L.since, { y: e.start });
   return e.start === e.end ? tpl(L.year, { y: e.start }) : tpl(L.span, { a: e.start, b: e.end });
 }
@@ -85,7 +82,7 @@ function mark(e: Ev, X: (v: number) => number, cy: number, half: number): [strin
 // The year ticks: a label over each, and a gridline down through the rows; every other
 // label is left out where the ticks stand close.
 function axis(X: (v: number) => number, x1: number, x2: number, y: number, bottom: number): string[] {
-  const every = (x2 - x1) / 7 < 38 ? 2 : 1;
+  const every = (x2 - x1) / (TICKS.length - 1) < 38 ? 2 : 1;
   const out: string[] = [];
   TICKS.forEach((d, i) => {
     out.push(el("line", { x1: X(d), x2: X(d), y1: y, y2: bottom, stroke: C.grid }));
