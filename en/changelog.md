@@ -25,6 +25,7 @@ All nine lectures have corrections, mostly to historical facts, sources, and rul
 - **Wording:** The whole book was rewritten in both languages. Long sentences are split, and some parallel points are now lists. The two surveys in [@sec-contested] give their numbers in tables.
 - **Figures and films:** The timeline in [@sec-history] now starts in 1820, and its first bar in 1835 with Barnum’s first show. In the figure of the four models in [@sec-theory], “truth not required” became “complete truth not essential,” and “truth required” became “truth important.”
 - **Figures and films:** The description of the figure in [@sec-contested] is corrected. Go Direct and corporate-owned media both remove the media layer, and creators replace it. The page had said that corporate-owned media replace it.
+- **Website:** The book's address opens the edition in your browser's language.
 
 ## December 13, 2026 {#v-2026-12-13 .unnumbered}
 
