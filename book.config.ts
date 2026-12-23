@@ -13,7 +13,7 @@ const HAN = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九
 const lectureZh = (n: string) => `第${HAN[Number(n)] ?? ` ${n} `}讲`;
 
 export default defineBook({
-  bookkit: "9ad028e08c7d82760858d69e752e47dc8e9f3622",
+  bookkit: "716ef7d1ad06ba473e1a6e6ace50d7f9c2fdae01",
   // The Chinese edition is the original; the English one follows it once it exists.
   editions: existsSync(new URL("./en/book.yml", import.meta.url)) ? ["zh", "en"] : ["zh"],
   original: "zh",
