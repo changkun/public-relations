@@ -21,7 +21,7 @@ const labels = {
     outcomesQuestion: "态度和行为的变化",
     impactName: "影响",
     impactTerm: "impact",
-    impactQuestion: "给组织、利益相关者和社会带来了什么",
+    impactQuestion: "给组织和社会带来了什么",
     describe: "公关效果分四层测量：产出（发布了什么，被谁报道）、接收效果（公众注意并理解了什么）、结果（态度和行为的变化）、影响（给组织、利益相关者和社会带来了什么），一层通向下一层。",
   },
   // The English name is the term itself, so the line that gives the term is empty.
@@ -37,7 +37,7 @@ const labels = {
     outcomesQuestion: "Changes in attitudes and behavior",
     impactName: "Impact",
     impactTerm: "",
-    impactQuestion: "What it brought for the organization, stakeholders and society",
+    impactQuestion: "Effects on the organization and society",
     describe: "The effects of public relations are measured at four levels, each leading to the next: outputs (what was released, and who covered it), out-takes (what publics noticed and understood), outcomes (changes in attitudes and behavior), and impact (what it brought for the organization, stakeholders and society).",
   },
 };
