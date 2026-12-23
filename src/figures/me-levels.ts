@@ -37,7 +37,7 @@ const labels = {
     outcomesQuestion: "Changes in attitudes and behavior",
     impactName: "Impact",
     impactTerm: "",
-    impactQuestion: "Effects on the organization and society",
+    impactQuestion: "Effect on organization and society",
     describe: "The effects of public relations are measured at four levels, each leading to the next: outputs (what was released, and who covered it), out-takes (what publics noticed and understood), outcomes (changes in attitudes and behavior), and impact (what it brought for the organization, stakeholders and society).",
   },
 };
