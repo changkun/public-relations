@@ -30,3 +30,4 @@ parts:
 back:
   - epilogue.md
   - glossary.md
+  - changelog.md

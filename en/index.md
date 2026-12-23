@@ -15,6 +15,8 @@ Public relations studies how an organization deals with the people it has to do 
 
 The book has three parts. [@sec-part-history] covers where the field came from and its basic theories. [@sec-part-practice] covers research and practice, from measuring effects to crisis communication. [@sec-part-norms] covers ethics and law, and several current practices on which there is no agreement yet. From the second lecture on, every lecture uses the same fictional organization as its example: a battery maker that wants to build a new plant outside a small town. A closing epilogue follows that case back through the nine lectures and lists the questions still open. The [@sec-preface] explains how to read the book.
 
+<!--UPDATED-->
+
 </div>
 </div>
 
