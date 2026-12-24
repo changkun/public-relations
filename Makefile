@@ -2,6 +2,8 @@
 # repository (see book.config.ts).
 #   make dev       build the working tree, serve http://localhost:4400, rebuild on change
 #   make build     strict build of the working tree into _site/
+#   make test      the type check and the tests
+#   make og        draw the link-preview images again after a change of cover or title
 #   make check     build from the last commit, then load every page in a browser
 #   make deploy    strict build from the last commit, check, publish
 #   make worktree N=figures   a checkout of its own on branch draft/figures;
@@ -24,6 +26,14 @@ dev: node_modules
 build: node_modules
 	npm run build
 
+test: node_modules
+	npm run typecheck
+	npm test
+
+og: node_modules
+	$(BOOKKIT) og-image zh
+	$(BOOKKIT) og-image en
+
 snapshot: node_modules
 	rm -rf $(SNAPSHOT) && mkdir -p $(SNAPSHOT)
 	git archive HEAD | tar -x -C $(SNAPSHOT)
@@ -32,7 +42,7 @@ snapshot: node_modules
 site: snapshot
 	cd $(SNAPSHOT) && $(BOOKKIT) build --out $(CURDIR)/_site
 
-check: site
+check: test site
 	$(BOOKKIT) shots --all
 	$(BOOKKIT) sweep zh/index.html zh/history/02-theory.html en/index.html en/history/02-theory.html --base $(BASE)
 	$(BOOKKIT) bounce zh/history/02-theory.html --base $(BASE)
@@ -57,4 +67,4 @@ unworktree:
 	git worktree remove --force $(WORKTREES)/pr-$(N)
 	git branch -q -D draft/$(N)
 
-.PHONY: dev build snapshot site check deploy worktree unworktree
+.PHONY: dev build test og snapshot site check deploy worktree unworktree

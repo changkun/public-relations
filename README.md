@@ -27,6 +27,7 @@ builds the site, checked out beside this repository (`../bookkit`, at the commit
 npm install
 make dev      # http://localhost:4400, rebuilds on change
 make build    # strict build into _site/
+make og       # draw the link-preview images again after a change of cover or title
 make deploy   # build from the last commit, check in a browser, publish
 ```
 
