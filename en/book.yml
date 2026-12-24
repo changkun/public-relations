@@ -1,7 +1,8 @@
 # The English edition: the same pages at the same paths as the Chinese original.
 title: Nine Lectures on Public Relations
+subtitle: ""
 author: Changkun Ou
-url: https://changkun.de/public-relations/en/
+url: https://changkun.de/public-relations/
 front:
   - index.md
   - preface.md
